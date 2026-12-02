@@ -1,1 +1,4 @@
-.~*.sc.lock
+~*.sc.lock
+web/node_modules/
+web/dist/
+web/mock/state.json
